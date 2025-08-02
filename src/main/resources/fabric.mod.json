@@ -1,0 +1,44 @@
+{
+	"schemaVersion": 1,
+	"id": "the-fallenworlds",
+	"version": "${version}",
+	"name": "The FallenWorlds",
+	"description": "Explore worlds fallen to ruin, collect their secrets and build weapons and tools to aid you against the hostiles you'll encounter",
+	"authors": [
+		"Joyeux Team"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "GNU Lesser General Public License v3",
+	"icon": "assets/the-fallenworlds/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.fallenworlds.TheFallenWorlds"
+		],
+		"client": [
+			"com.fallenworlds.TheFallenWorldsClient"
+		],
+		"fabric-datagen": [
+			"com.fallenworlds.TheFallenWorldsDataGenerator"
+		]
+	},
+	"mixins": [
+		"the-fallenworlds.mixins.json",
+		{
+			"config": "the-fallenworlds.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.16.14",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
